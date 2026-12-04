@@ -5,8 +5,8 @@ Usage:
 
 pip install requests
 
-export LM_COMPANY="yourportal"        # the part before .logicmonitor.com
-export LM_ACCESS_ID="..."             # LMv1 API token
+export LM_COMPANY="yourportal"       
+export LM_ACCESS_ID="..."            
 export LM_ACCESS_KEY="..."
 
 python lm_windows_instances.py
